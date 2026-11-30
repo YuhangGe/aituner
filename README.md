@@ -27,3 +27,7 @@ Tap play and play or sing a single note. The display shows its note name and fre
 ## Metronome
 
 Set a tempo from **30 to 240 BPM** with the slider or the plus and minus buttons. Choose **2/4, 3/4, or 4/4**, then tap play. The first beat of each bar is accented, and the current beat lights up.
+
+## License
+
+[MIT License](LICENSE)

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">調音器</string>
+    <string name="guitar_tab">吉他調音</string>
+    <string name="pitch_tab">音高偵測</string>
+    <string name="standard_tuning">標準調弦 · E A D G B E</string>
+    <string name="chromatic_pitch">十二平均律 · A4 = 440 Hz</string>
+    <string name="permission_warning">需要麥克風權限 · 點按授權</string>
+    <string name="permission_settings">麥克風權限已關閉 · 點按前往設定</string>
+    <string name="choose_string">選擇琴弦</string>
+    <string name="string_unchecked">未調音</string>
+    <string name="target_string">目標 %1$s · %2$.2f Hz</string>
+    <string name="deviation">%1$+.1f 音分</string>
+    <string name="flat">偏低</string>
+    <string name="center">準確</string>
+    <string name="sharp">偏高</string>
+    <string name="start_tuning">開始調音</string>
+    <string name="start_detection">開始偵測</string>
+    <string name="stop">停止</string>
+    <string name="idle">等待開始</string>
+    <string name="waiting_guitar">請一次撥動一根弦</string>
+    <string name="waiting_pitch">等待單音輸入</string>
+    <string name="audio_error">無法讀取麥克風，請重試</string>
+    <string name="pitch_chart">鋼琴音域音高軌跡，最近一分鐘</string>
+    <string name="pitch_chart_hint">停止後橫向滑動查看音域 · 縱向滑動回看最近一分鐘</string>
+    <string name="metronome_tab">節拍器</string>
+    <string name="start_metronome">啟動節拍器</string>
+    <string name="tempo_decrease">降低速度</string>
+    <string name="tempo_increase">提高速度</string>
+    <string name="time_signature">拍號</string>
+    <string name="metronome_error">無法播放節拍，請重試。</string>
+</resources>

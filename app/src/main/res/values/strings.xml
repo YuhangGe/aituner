@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Tuner</string>
+    <string name="guitar_tab">Guitar Tuner</string>
+    <string name="pitch_tab">Pitch Detection</string>
+    <string name="standard_tuning">Standard tuning · E A D G B E</string>
+    <string name="chromatic_pitch">Equal temperament · A4 = 440 Hz</string>
+    <string name="permission_warning">Microphone access needed · Tap to allow</string>
+    <string name="permission_settings">Microphone blocked · Open settings</string>
+    <string name="choose_string">Select a string</string>
+    <string name="string_unchecked">Unchecked</string>
+    <string name="target_string">Target %1$s · %2$.2f Hz</string>
+    <string name="current_frequency" translatable="false">%1$.2f Hz</string>
+    <string name="empty_frequency" translatable="false">— Hz</string>
+    <string name="empty_note" translatable="false">—</string>
+    <string name="deviation">%1$+.1f cents</string>
+    <string name="flat">Flat</string>
+    <string name="center">In tune</string>
+    <string name="sharp">Sharp</string>
+    <string name="start_tuning">Start tuning</string>
+    <string name="start_detection">Start detection</string>
+    <string name="stop">Stop</string>
+    <string name="idle">Ready</string>
+    <string name="waiting_guitar">Pluck one string at a time</string>
+    <string name="waiting_pitch">Listening for a single note</string>
+    <string name="audio_error">Couldn’t read the microphone. Try again.</string>
+    <string name="pitch_chart">Piano pitch history, most recent minute</string>
+    <string name="pitch_chart_hint">After stopping, swipe sideways for pitch or vertically for the latest minute.</string>
+    <string name="metronome_tab">Metronome</string>
+    <string name="start_metronome">Start metronome</string>
+    <string name="tempo_decrease">Decrease tempo</string>
+    <string name="tempo_increase">Increase tempo</string>
+    <string name="time_signature">Time signature</string>
+    <string name="metronome_error">Couldn’t play the metronome. Try again.</string>
+    <string name="bpm" translatable="false">BPM</string>
+</resources>

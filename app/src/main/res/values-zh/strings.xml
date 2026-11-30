@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">调音器</string>
+    <string name="guitar_tab">吉他调音</string>
+    <string name="pitch_tab">音高检测</string>
+    <string name="standard_tuning">标准调弦 · E A D G B E</string>
+    <string name="chromatic_pitch">十二平均律 · A4 = 440 Hz</string>
+    <string name="permission_warning">需要麦克风权限 · 点击授权</string>
+    <string name="permission_settings">麦克风权限已关闭 · 点击前往设置</string>
+    <string name="choose_string">选择琴弦</string>
+    <string name="string_unchecked">未调音</string>
+    <string name="target_string">目标 %1$s · %2$.2f Hz</string>
+    <string name="deviation">%1$+.1f 音分</string>
+    <string name="flat">偏低</string>
+    <string name="center">准确</string>
+    <string name="sharp">偏高</string>
+    <string name="start_tuning">开始调音</string>
+    <string name="start_detection">开始检测</string>
+    <string name="stop">停止</string>
+    <string name="idle">等待开始</string>
+    <string name="waiting_guitar">请一次拨动一根弦</string>
+    <string name="waiting_pitch">等待单音输入</string>
+    <string name="audio_error">无法读取麦克风，请重试</string>
+    <string name="pitch_chart">钢琴音域音高轨迹，最近一分钟</string>
+    <string name="pitch_chart_hint">停止后横滑查看音域 · 纵滑回看最近一分钟</string>
+    <string name="metronome_tab">节拍器</string>
+    <string name="start_metronome">启动节拍器</string>
+    <string name="tempo_decrease">降低速度</string>
+    <string name="tempo_increase">提高速度</string>
+    <string name="time_signature">拍号</string>
+    <string name="metronome_error">无法播放节拍，请重试。</string>
+</resources>

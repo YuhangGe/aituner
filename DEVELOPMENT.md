@@ -31,7 +31,7 @@ adb install -r "$release_dir/Tuner-1.0-release.apk"
 
 ## GitHub Actions 与 Releases
 
-[Android build and release](.github/workflows/android.yml) 会在 Pull Request、推送到 `main` 或手动运行时执行单元测试、Lint 和 Release 构建。推送 `v*` 标签后，工作流还会签名 APK 并将 `Tuner-1.0-release.apk` 上传到该标签对应的 GitHub Release。
+[Android build and release](.github/workflows/android.yml) 只在手动运行时启动。打开 **Actions → Android build and release → Run workflow**，将 `release_tag` 留空即可运行单元测试、Lint 和 Release 构建。未签名 APK 可在该次运行的 Artifacts 中下载。[GitHub 手动运行工作流文档](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
 
 ### 首次配置
 
@@ -57,6 +57,12 @@ tr -d '\r\n' < "$signing_dir/password" | gh secret set ANDROID_RELEASE_KEYSTORE_
 ```sh
 git tag v1.0-build.1
 git push origin v1.0-build.1
+```
+
+然后在 GitHub 的 **Run workflow** 表单中填写 `release_tag`，或运行以下命令。工作流会检出该标签对应的源码、构建和签名，再将 `Tuner-1.0-release.apk` 上传到该标签的 GitHub Release。
+
+```sh
+gh workflow run android.yml -f release_tag=v1.0-build.1
 ```
 
 包名为 `com.aituner.app`，当前 Android 显示版本为 `1.0`，内部版本代码为 `7`。连续发布构建时可使用 `v1.0-build.2` 等新标签区分 GitHub Releases。
